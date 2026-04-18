@@ -1,21 +1,23 @@
-# Add project specific ProGuard rules here.
-# You can control the set of applied configuration files using the
-# proguardFiles setting in build.gradle.
-#
-# For more details, see
-#   http://developer.android.com/guide/developing/tools/proguard.html
+# Keep metadata required by Retrofit, Hilt and Gson-based DTO parsing.
+-keepattributes Signature
+-keepattributes RuntimeVisibleAnnotations
+-keepattributes RuntimeVisibleParameterAnnotations
+-keepattributes AnnotationDefault
 
-# If your project uses WebView with JS, uncomment the following
-# and specify the fully qualified class name to the JavaScript interface
-# class:
-#-keepclassmembers class fqcn.of.javascript.interface.for.webview {
-#   public *;
-#}
+# Gson DTOs used by the fake BFF.
+-keep class com.example.uno.**Dto { *; }
 
-# Uncomment this to preserve the line number information for
-# debugging stack traces.
-#-keepattributes SourceFile,LineNumberTable
+# Retrofit service interfaces.
+-keep interface com.example.uno.**Api
 
-# If you keep the line number information, uncomment this to
-# hide the original source file name.
-#-renamesourcefileattribute SourceFile
+# Room entities and generated code access.
+-keep class androidx.room.RoomDatabase_Impl
+-keep class com.example.uno.**Entity { *; }
+
+# Keep Hilt entry points and generated injectors.
+-keep class dagger.hilt.** { *; }
+-keep class * extends dagger.hilt.internal.GeneratedComponent
+
+# Preserve stack traces enough for crash reporting.
+-keepattributes SourceFile,LineNumberTable
+-renamesourcefileattribute SourceFile
