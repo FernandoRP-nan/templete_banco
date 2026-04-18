@@ -4,8 +4,8 @@ import com.example.uno.MainDispatcherRule
 import com.example.uno.feature.auth.domain.model.SessionTokens
 import com.example.uno.feature.auth.domain.repository.AuthRepository
 import com.example.uno.feature.auth.domain.usecase.LoginUseCase
-import kotlin.test.assertFalse
-import kotlin.test.assertTrue
+import junit.framework.TestCase.assertFalse
+import junit.framework.TestCase.assertTrue
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
