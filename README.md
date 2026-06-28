@@ -1,8 +1,6 @@
-# Uno Bank — Plantilla Android bancaria
+# Uno Bank — App bancaria Android
 
-Plantilla de app bancaria móvil en **Kotlin** y **Jetpack Compose**, pensada como base reutilizable para proyectos fintech. Incluye autenticación, dashboard, movimientos paginados, centro de seguridad y un **backend simulado** integrado para desarrollo sin servidor real.
-
-> Proyecto colaborativo. Repositorio original: [Marco-Antonio-AH/templete_banco](https://github.com/Marco-Antonio-AH/templete_banco). Copia de referencia mantenida por [FernandoRP-nan](https://github.com/FernandoRP-nan).
+App móvil fintech en **Kotlin** y **Jetpack Compose**: autenticación, dashboard, movimientos paginados, centro de seguridad y **backend simulado** para desarrollo sin servidor real.
 
 ## Características
 
@@ -105,9 +103,9 @@ Incluye pruebas de `LoginViewModel` con `MainDispatcherRule` y Turbine.
 
 ## Colaboradores
 
-- **Marco Antonio** — [Marco-Antonio-AH](https://github.com/Marco-Antonio-AH)
-- **Fernando Rodríguez Prianti** — documentación y copia de referencia
+- [Fernando Rodríguez Prianti](https://github.com/FernandoRP-nan)
+- [Marco Antonio](https://github.com/Marco-Antonio-AH)
 
 ## Licencia
 
-Uso educativo y como plantilla de referencia. Consultar a los autores antes de uso comercial.
+Uso educativo y como base de referencia. Consultar a los autores antes de uso comercial.
