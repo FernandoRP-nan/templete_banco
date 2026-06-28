@@ -59,8 +59,8 @@ Cada feature sigue capas **presentation → domain → data** con repositorios e
 ## Ejecución
 
 ```bash
-git clone https://github.com/FernandoRP-nan/templete_banco.git
-cd templete_banco
+git clone https://github.com/FernandoRP-nan/uno-bank.git
+cd uno-bank
 git checkout banca
 ./gradlew assembleDebug
 ```
